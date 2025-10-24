@@ -1,6 +1,5 @@
 
 import 'package:flutter/material.dart';
-import 'package:gp2xx/screens/edit/edit.dart';
 import 'package:gp2xx/widgets/appbar/appbar.dart';
 
 class HomePageBar extends StatelessWidget implements PreferredSizeWidget {
@@ -13,9 +12,6 @@ class HomePageBar extends StatelessWidget implements PreferredSizeWidget {
       actions: [
         ElevatedButton(
           onPressed: () {
-            // Navigator.push(context, MaterialPageRoute(builder: (context) {
-            //   return EditPage();
-            // }));
             Navigator.pushNamed(context, '/editpage');
             // Navigator.pushReplacementNamed(context, '/editpage');
           },

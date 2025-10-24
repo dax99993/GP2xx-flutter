@@ -19,7 +19,7 @@ class ConnectBanner extends StatelessWidget {
             width: 350,
             child: Text(
               "Please connect GP-200 to your device",
-              style: TextStyle(fontSize: 32, color: Colors.white),
+              style: TextStyle(fontSize: 24, color: Colors.white),
               textAlign: TextAlign.center,
             ),
           ),
