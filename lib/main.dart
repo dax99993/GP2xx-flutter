@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:gp2xx/screens/about.dart';
-import 'package:gp2xx/screens/edit/edit.dart';
-import 'package:gp2xx/screens/home.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:gp2xx/src2/presentation/pages/about.dart';
+import 'package:gp2xx/src2/presentation/pages/edit/edit.dart';
+import 'package:gp2xx/src2/presentation/pages/home.dart';
 
 void main() {
-
-
-  runApp(const MyApp());
+  runApp(ProviderScope(child: MyApp()));
 }
 
 class MyApp extends StatelessWidget {
@@ -18,10 +17,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
-      // theme: ThemeData(
-      //   brightness: Brightness.dark,
-      // ),
+      title: 'Flutter Midi Demo',
       darkTheme: ThemeData.dark(),
       themeMode: ThemeMode.dark,
       home: MyHomePage(title: ''),
